@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nabhan Shabeel | Motion Graphics Designer</title>
+<meta name="description" content="Motion graphics designer and multimedia faculty from Kerala. Logo animations, social media motion ads, video edits and promo videos.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%237a0f2e'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>NS</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#7a0f2e;--deep:#4a0618;--rose:#a3163f;--paper:#dcdce1;--ink:#16121a;--white:#fff;
+--display:'Anton','Impact',sans-serif;--hand:'Caveat','Comic Sans MS',cursive;--body:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid #ffb3c6;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.hand{font-family:var(--hand);font-weight:700}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.02em;line-height:1.05}
+h2{font-size:clamp(2rem,5vw,3rem)}
+.torn{clip-path:polygon(0 0,100% 0,100% 94%,96% 97%,92% 93%,87% 98%,82% 94%,76% 97%,71% 93%,65% 98%,59% 94%,53% 97%,47% 93%,41% 98%,35% 94%,29% 97%,23% 93%,17% 98%,11% 94%,5% 97%,0 94%)}
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:10;background:rgba(74,6,24,.94);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--display);font-size:1.4rem;color:#fff;text-decoration:none;letter-spacing:.04em}
+nav ul{display:flex;gap:6px;list-style:none;padding:0}
+nav a.tab{display:block;padding:6px 14px;border-radius:99px;color:#f3d5dd;text-decoration:none;font-weight:500;font-size:.95rem}
+nav a.tab:hover{background:rgba(255,255,255,.12)}
+nav a.tab.on{background:#fff;color:var(--wine)}
+.view{display:none;padding-top:60px;min-height:100vh}
+.view.on{display:block}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 70% 10%,var(--rose),var(--wine) 45%,var(--deep));color:#fff;padding:70px 0 120px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.hero .hi{font-size:clamp(2.6rem,6vw,4rem);line-height:1;transform:rotate(-3deg);display:inline-block;margin-bottom:6px}
+.hero h1{font-size:clamp(3rem,9vw,6.2rem);margin:4px 0 14px}
+.hero p.bio{max-width:52ch;color:#f6dce3}
+.tag{position:absolute;font-size:clamp(1.3rem,3vw,2rem);color:#fff;opacity:.95}
+.t1{top:22px;left:4%;transform:rotate(-8deg)}.t2{top:30px;right:5%;transform:rotate(6deg)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid #fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn.solid{background:#fff;color:var(--wine)}.btn.ghost{color:#fff}
+.btn.dark{background:var(--wine);border-color:var(--wine);color:#fff}
+.photo{justify-self:center;width:min(320px,80%);aspect-ratio:3/4;border:6px solid #fff;border-radius:6px;transform:rotate(2.5deg);background:#5a0b22;overflow:hidden;box-shadow:8px 10px 0 rgba(0,0,0,.25);display:grid;place-items:center}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo span{font-family:var(--display);font-size:5rem;color:#ffffff40}
+section.blk{padding:64px 0}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:28px}
+.cat{border:2px solid var(--wine);border-radius:18px;padding:20px;background:#ececf0;text-decoration:none;display:block;transition:background .2s,color .2s}
+.cat:hover{background:var(--wine);color:#fff}
+.cat h3{font-size:1.5rem;margin-bottom:6px}
+.cat p{font-size:.95rem;opacity:.85}
+.band{background:var(--wine);color:#fff}
+.stats{display:flex;flex-wrap:wrap;gap:30px 60px}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:3.4rem;line-height:1}
+.stat span{color:#f3d5dd}
+/* work */
+.pagehead{background:var(--wine);color:#fff;padding:54px 0 90px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:-34px 0 28px;position:relative;z-index:2}
+.chip{font:inherit;font-weight:500;border:2px solid var(--wine);background:#ececf0;color:var(--wine);padding:7px 16px;border-radius:99px;cursor:pointer}
+.chip.on{background:var(--wine);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;padding-bottom:70px}
+.card{background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;border:2px solid transparent;display:block;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--wine);transform:translateY(-3px)}
+.thumb{aspect-ratio:16/9;background:linear-gradient(135deg,var(--rose),var(--deep));display:grid;place-items:center;color:#fff;position:relative}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;position:relative}
+.play:after{content:"";border-left:16px solid var(--wine);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.card .meta{padding:14px 16px 16px}
+.card h3{font-size:1.25rem}.card small{color:#6a5560}
+.note{background:#fff7d6;border:2px dashed #c9a400;border-radius:10px;padding:12px 16px;margin-bottom:22px;font-size:.95rem}
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.tl{border-left:3px solid var(--wine);padding-left:22px;margin-top:22px}
+.job{margin-bottom:26px;position:relative}
+.job:before{content:"";position:absolute;left:-30px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--wine)}
+.job h3{font-size:1.35rem}.job .when{color:var(--wine);font-weight:600;font-size:.92rem}
+.job ul{padding-left:18px;margin-top:6px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pills li{list-style:none;border:2px solid var(--wine);border-radius:99px;padding:3px 14px;font-size:.92rem;background:#ececf0}
+.ach{background:var(--wine);color:#fff;border-radius:16px;padding:22px;margin-top:16px}
+.ach h3{font-size:1.4rem}
+/* connect */
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;padding:60px 0 80px}
+.line{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid #b9b9c2;text-decoration:none}
+.line b{font-family:var(--display);font-weight:400;font-size:1.1rem;min-width:92px;color:var(--wine)}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem}
+input,select,textarea{width:100%;font:inherit;padding:11px 14px;border-radius:10px;border:2px solid #b9b9c2;background:#f5f5f8;margin-top:4px}
+input:focus,select:focus,textarea:focus{border-color:var(--wine);outline:none}
+.pic{background:#fff;padding:6px 6px 8px;border-radius:4px;box-shadow:5px 6px 0 rgba(0,0,0,.25);transform:rotate(2deg)}
+.pic img{display:block;width:100%;height:auto;border-radius:2px}
+.pic figcaption{font-family:var(--hand);font-weight:700;font-size:1.15rem;color:var(--wine);text-align:center;line-height:1.1;margin-top:4px}
+.pic p{font-size:.92rem;line-height:1.45;color:#3a2f36;text-align:center;padding:6px 8px 4px}
+.pic.tall{max-width:280px;margin:18px auto 0}
+.pic.wide{transform:rotate(-1deg);margin-top:18px}
+.pic.wide figcaption{font-size:1.4rem}
+.ph{display:grid;place-items:center;text-align:center;padding:14px;font-weight:600;font-size:.9rem}
+.pic .ph{background:#f1e6ea;color:var(--wine);border:2px dashed var(--wine)}
+.photo.ph{color:#ffffffcc}
+.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:36px}
+.intro .lead{font-size:1.18rem}
+.facts{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:22px;font-size:.95rem}
+.facts b{font-family:var(--display);font-weight:400;color:var(--wine);letter-spacing:.04em}
+.mentor{background:linear-gradient(135deg,var(--rose),var(--deep));color:#fff;padding:64px 0 96px;margin-top:34px}
+.mentor .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:46px;align-items:center}
+.mentor .big{font-family:var(--display);font-size:5.5rem;line-height:1}
+.achgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:20px}
+.achgrid .ach{margin-top:0}
+.sec{padding:50px 22px 24px}
+.pic.tall{max-width:300px;width:100%;justify-self:center}
+footer{background:var(--deep);color:#f3d5dd;text-align:center;padding:34px 22px}
+footer .hand{font-size:1.6rem;color:#fff}
+@media(max-width:780px){
+.hero .wrap,.two,.cgrid,.intro,.mentor .wrap{grid-template-columns:1fr}
+.photo{order:-1;width:55%}
+.t1,.t2{display:none}
+nav a.tab{padding:6px 10px;font-size:.88rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+<div class="wrap">
+<a class="logo" href="#home">NABHAN SHABEEL</a>
+<ul>
+<li><a class="tab" href="#home">Home</a></li>
+<li><a class="tab" href="#work">Work</a></li>
+<li><a class="tab" href="#about">About</a></li>
+<li><a class="tab" href="#connect">Connect</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- HOME -->
+<main>
+<div class="view" id="home">
+<div class="hero torn">
+<span class="tag hand t1">Motion Designer</span>
+<span class="tag hand t2">Motion Graphics Designer</span>
+<div class="wrap">
+<div>
+<span class="hi hand">Haiii, I'm</span>
+<h1>NABHAN<br>SHABEEL</h1>
+<p class="bio">Motion graphics designer and multimedia faculty from Kerala. I make animated visuals, video edits and campaign creatives for brands, agencies and events, and I teach the same tools to the next batch of creatives.</p>
+<div class="btns">
+<a class="btn solid" href="#work">See my work</a>
+<a class="btn ghost" href="#connect">Hire me</a>
+<a class="btn ghost" href="https://www.behance.net/nabhanshabeel" target="_blank" rel="noopener">View my Behance</a>
+</div>
+</div>
+<div class="photo" data-img="profile" data-alt="Nabhan Shabeel" data-fixed="1"></div>
+</div>
+</div>
+
+<section class="blk">
+<div class="wrap">
+<h2>What I make</h2>
+<div class="cats" id="homecats"></div>
+</div>
+</section>
+
+<section class="blk band torn" style="padding-bottom:90px">
+<div class="wrap">
+<span class="hand" style="font-size:2rem">Quick facts</span>
+<div class="stats" style="margin-top:14px">
+<div class="stat"><b>20+</b><span>students trained and mentored</span></div>
+<div class="stat"><b>5th</b><span>rank, University of Calicut Multimedia 2024</span></div>
+<div class="stat"><b>2021</b><span>working in agencies since</span></div>
+</div>
+</div>
+</section>
+
+<section class="blk">
+<div class="wrap">
+<h2>Tools I work in</h2>
+<ul class="pills" style="padding:0">
+<li>After Effects</li><li>Premiere Pro</li><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Lightroom</li><li>Figma</li><li>Blender</li><li>Magnific</li><li>CapCut</li>
+</ul>
+<div class="btns"><a class="btn dark" href="#connect">Start a project</a></div>
+</div>
+</section>
+</div>
+
+<!-- WORK -->
+<div class="view" id="work">
+<div class="pagehead torn"><div class="wrap"><h2>My work</h2><p class="hand" style="font-size:1.6rem">Pick a category. Tap a card to watch.</p></div></div>
+<div class="wrap">
+<div class="chips" id="chips" role="group" aria-label="Filter work"></div>
+<div class="note"><b>Nabhan:</b> these are sample cards. Open <code>index.html</code>, find <code>const WORKS</code> near the bottom, and replace each title and link with your real videos.</div>
+<div class="grid" id="grid" style="padding-bottom:30px"></div>
+<div style="text-align:center;padding-bottom:70px"><p class="hand" style="font-size:1.6rem">Want to see more?</p><a class="btn dark" href="https://www.behance.net/nabhanshabeel" target="_blank" rel="noopener">Full portfolio on Behance</a></div>
+</div>
+</div>
+
+<!-- ABOUT -->
+<div class="view" id="about">
+<div class="pagehead torn"><div class="wrap"><h2>About me</h2><p class="hand" style="font-size:1.6rem">Motion Graphics Designer  |  Mentor</p></div></div>
+
+<div class="wrap sec">
+<div class="two">
+<div>
+<h2 style="font-size:2rem">Experience</h2>
+<div class="tl">
+<div class="job"><h3>Multimedia Faculty &amp; Mentor</h3><div class="when">Cre8 Digital Academy, Malappuram | May 2026 to now</div><ul><li>Teach Photoshop, Illustrator, Lightroom, InDesign, Premiere Pro, After Effects and Figma.</li><li>Guide students toward creative specializations and career readiness.</li></ul></div>
+<div class="job"><h3>Freelance Motion Graphics Designer</h3><div class="when">July 2024 to May 2026</div><ul><li>Motion graphics and design projects for advertising agencies and commercial clients.</li><li>Promotional animations, social media visuals and brand deliverables.</li></ul></div>
+<div class="job"><h3>Motion Graphics Designer &amp; Video Editor</h3><div class="when">Lerita Ads, Ernakulam | 2022 to 2024, part time</div><ul><li>Motion graphics, video edits and graphic assets for advertising campaigns.</li></ul></div>
+<div class="job"><h3>Trainee Graphic Designer</h3><div class="when">Cameon Ads, Malappuram | 2021 to 2022, part time</div><ul><li>Graphic design, layout and production workflows in an agency.</li></ul></div>
+</div>
+</div>
+<div>
+<h2 style="font-size:2rem">Education</h2>
+<p style="margin-top:12px"><b>MSc Electronic Media</b><br>Pondicherry Central University, 2024 to 2026</p>
+<p style="margin-top:10px"><b>BA Multimedia</b><br>GEMS Arts and Science College, Malappuram, 2021 to 2024</p>
+<h2 style="font-size:2rem;margin-top:34px">Expertise</h2>
+<ul class="pills" style="padding:0"><li>Motion Graphics</li><li>Video Editing</li><li>2D Animation</li><li>Post-Production</li><li>VFX</li><li>Event &amp; Promo Animation</li><li>Social Media Creatives</li><li>AI-Assisted Workflows</li><li>UI/UX</li><li>Color Grading</li><li>Print &amp; Packaging</li></ul>
+<h2 style="font-size:2rem;margin-top:34px">Tools</h2>
+<ul class="pills" style="padding:0"><li>After Effects</li><li>Premiere Pro</li><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Lightroom</li><li>Figma</li><li>Blender</li><li>CapCut</li></ul>
+</div>
+</div>
+
+<h2 style="font-size:2rem;margin-top:56px">Achievements</h2>
+<div class="achgrid">
+<div class="ach"><span class="hand" style="font-size:1.3rem">Speaker</span><h3>FutureX AI Summit</h3><p>Led a seminar on AI in creative production and worked on the core event crew for motion graphics and animation.</p></div>
+<div class="ach"><span class="hand" style="font-size:1.3rem">5th Rank</span><h3>University of Calicut</h3><p>Multimedia batch of 2024, with consistent academic excellence alongside practical creative work.</p></div>
+<div class="ach"><span class="hand" style="font-size:1.3rem">Mentor</span><h3>20+ students</h3><p>Trained and mentored in core multimedia tools and creative workflows.</p></div>
+</div>
+</div>
+<div class="wrap intro">
+<div>
+<span class="hand" style="font-size:2rem;color:var(--wine)">Hey, I'm Nabhan</span>
+<h2 style="margin:4px 0 16px">Motion Graphics Designer</h2>
+<p class="lead">I'm a motion graphics designer and multimedia faculty with hands-on agency, freelance and commercial production experience. I craft animated visuals, video edits and design assets in Adobe Creative Cloud, focused on motion, visual storytelling and practical production workflows for brands, agencies and events.</p>
+<p style="margin-top:12px">Alongside my own projects, I teach and guide students in creative software.</p>
+<div class="facts">
+<div><b>BASED IN</b><br>Kerala, India</div>
+<div><b>LANGUAGES</b><br>English, Hindi, Malayalam</div>
+<div><b>INTERESTS</b><br>Anime, movies, gaming, videography</div>
+</div>
+<div class="btns"><a class="btn dark" href="#work">See my work</a><a class="btn dark" href="#connect" style="background:transparent;color:var(--wine)">Hire me</a></div>
+</div>
+<figure class="pic tall"><div data-img="seminar" data-alt="Nabhan holding a memento after leading the AI in creative production seminar" data-ratio="3/4"></div><figcaption>Seminar memento</figcaption><p>Receiving a memento after leading a seminar on AI in creative production at the FutureX AI Summit, Malappuram.</p></figure>
+</div>
+
+<section class="mentor torn">
+<div class="wrap">
+<figure class="pic wide" style="margin:0"><div data-img="students" data-alt="Group graduation photo with the students I mentored" data-ratio="16/9"></div><figcaption>Graduation day of my Students</figcaption><p>Celebrating with the students I mentored. I helped them build project portfolios and step into creative roles.</p></figure>
+<div>
+<span class="hand" style="font-size:1.8rem">Mentoring</span>
+<div class="big">20+</div>
+<h3 style="font-size:1.6rem;margin-bottom:10px">Students trained &amp; mentored</h3>
+<p style="color:#f6dce3">I train learners in core multimedia tools and creative workflows, help them build practical project portfolios, solve technical challenges and move into creative roles that fit their strengths.</p>
+</div>
+</div>
+</section>
+
+</div>
+
+<!-- CONNECT -->
+<div class="view" id="connect">
+<div class="pagehead torn"><div class="wrap"><h2>Let's get creative</h2><p class="hand" style="font-size:1.6rem">Dont hesitate to reach out.</p></div></div>
+<div class="wrap cgrid">
+<div>
+<a class="line" href="mailto:nabhan.motion@gmail.com"><b>Email</b>nabhan.motion@gmail.com</a>
+<a class="line" href="https://instagram.com/nabhan.creates" target="_blank" rel="noopener"><b>Instagram</b>@nabhan.creates</a>
+<a class="line" href="https://www.behance.net/nabhanshabeel" target="_blank" rel="noopener"><b>Behance</b>behance.net/nabhanshabeel</a>
+<a class="line" href="https://www.linkedin.com/in/nabhan-shabeel-67a07b362" target="_blank" rel="noopener"><b>LinkedIn</b>Nabhan Shabeel</a>
+<div class="line"><b>Location</b>Kerala, India</div>
+<p style="margin-top:18px">Open to full-time roles, freelance projects and teaching collaborations.</p>
+</div>
+<div class="ach" style="align-self:start;padding:30px">
+<h3 style="font-size:2rem">Have a project in mind?</h3>
+<p style="margin:10px 0 22px">Tap the button and a new Gmail message opens, already addressed to me. Just tell me what you need.</p>
+<a class="btn solid" href="https://mail.google.com/mail/?view=cm&fs=1&to=nabhan.motion@gmail.com&su=Project%20enquiry%20from%20your%20portfolio" target="_blank" rel="noopener">Email me on Gmail</a>
+</div>
+</div>
+</div>
+</main>
+
+<footer>
+<p class="hand">Let's get creative</p>
+<p>&copy; <span id="yr"></span> Nabhan Shabeel | <a href="https://instagram.com/nabhan.creates" target="_blank" rel="noopener">@nabhan.creates</a> | <a href="https://www.behance.net/nabhanshabeel" target="_blank" rel="noopener">Behance</a> | <a href="https://www.linkedin.com/in/nabhan-shabeel-67a07b362" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script>
+const CATS=[
+["Logo Animation","Brand marks that move, built for intros and reels."],
+["Social Media Ads","Short motion ads and campaign creatives for feeds and stories."],
+["Video Edits","Cuts, color and sound for reels, vlogs and long form."],
+["Promo Videos","App, Product and event promos with a clear call to action."],
+["2D Animation","Character and explainer animation."],
+["Event Visuals","Stage screens, openers and event motion packages."]
+];
+/* ===== EDIT YOUR WORK HERE =====
+ category must match a name in CATS above.
+ link: YouTube, Google Drive or Instagram URL of the video.
+ thumb: optional image path like "images/logo1.jpg" (leave "" for a plain card). */
+const WORKS=[
+{title:"Logo reveal, sample 1",category:"Logo Animation",client:"Client name",link:"https://youtube.com",thumb:""},
+{title:"Logo sting, sample 2",category:"Logo Animation",client:"Client name",link:"https://youtube.com",thumb:""},
+{title:"Festival offer ad",category:"Social Media Ads",client:"Client name",link:"https://instagram.com/nabhan.creates",thumb:""},
+{title:"Product launch reel",category:"Social Media Ads",client:"Client name",link:"https://instagram.com/nabhan.creates",thumb:""},
+{title:"Event highlight edit",category:"Video Edits",client:"Client name",link:"https://youtube.com",thumb:""},
+{title:"Brand promo video",category:"Promo Videos",client:"CoffeeLabs",link:"https://youtu.be/GyNkQGr_vCU",thumb:""},
+{title:"Explainer animation",category:"2D Animation",client:"Client name",link:"https://youtube.com",thumb:""},
+{title:"Summit opener",category:"Event Visuals",client:"FutureX AI Summit",link:"https://youtube.com",thumb:""}
+];
+
+/* ===== YOUR PHOTOS: just change the file names below =====
+ Put the files inside the "images" folder next to index.html. */
+const IMAGES={
+ profile:"images/nabhan.jpg",     // photo on the Home page
+ seminar:"images/seminar.jpg",    // portrait with memento (About page)
+ students:"images/students.jpg"   // group photo with students (About page)
+};
+document.querySelectorAll("[data-img]").forEach(el=>{
+ const src=IMAGES[el.dataset.img],im=new Image();
+ im.alt=el.dataset.alt||"";
+ if(el.dataset.ratio)el.style.aspectRatio=el.dataset.ratio;
+ im.onload=()=>{el.textContent="";el.classList.remove("ph");if(!el.dataset.fixed)el.style.aspectRatio="auto";el.append(im)};
+ im.onerror=()=>{el.classList.add("ph");el.textContent="Add your photo here: "+src};
+ im.src=src;
+});
+
+const $=s=>document.querySelector(s);
+let cur="All";
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+/* YouTube thumbnails are picked up automatically from the link.
+ If you set thumb:"images/xyz.jpg" for a card, your own image is used instead. */
+function ytId(u){const m=String(u).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/|live\/))([\w-]{11})/);return m?m[1]:""}
+function thumbOf(w){
+ if(w.thumb)return {src:w.thumb,fb:""};
+ const id=ytId(w.link);
+ return id?{src:`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`,fb:`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}:{src:"",fb:""};
+}
+function drawGrid(){
+ $("#grid").innerHTML=WORKS.filter(w=>cur==="All"||w.category===cur).map(w=>{const t=thumbOf(w);return `<a class="card" href="${esc(w.link)}" target="_blank" rel="noopener"><div class="thumb">${t.src?`<img src="${esc(t.src)}" data-fb="${esc(t.fb)}" alt="" loading="lazy" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}else{this.remove()}">`:""}<span class="play"></span></div><div class="meta"><h3>${esc(w.title)}</h3><small>${esc(w.category)} | ${esc(w.client)}</small></div></a>`}).join("")
+ || "<p>No work in this category yet.</p>";
+ document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.dataset.c===cur));
+}
+$("#chips").innerHTML=["All",...CATS.map(c=>c[0])].map(c=>`<button class="chip" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+$("#chips").onclick=e=>{if(e.target.dataset.c){cur=e.target.dataset.c;drawGrid()}};
+$("#homecats").innerHTML=CATS.map(c=>`<a class="cat" href="#work" data-c="${esc(c[0])}"><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p></a>`).join("");
+$("#homecats").onclick=e=>{const a=e.target.closest(".cat");if(a){cur=a.dataset.c;drawGrid()}};
+
+function route(){
+ const id=(location.hash||"#home").slice(1);
+ const ok=["home","work","about","connect"].includes(id)?id:"home";
+ document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id===ok));
+ document.querySelectorAll("a.tab").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+ok));
+ scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();drawGrid();
+$("#yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
